@@ -1,4 +1,4 @@
-class Solution {
+class Adddigit {
     public int addDigits(int num) {
         while (num >= 10) {
             int sum = 0;
